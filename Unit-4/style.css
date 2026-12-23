@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px; font-family: 'Segoe UI', Verdana, sans-serif; line-height: 1.6; background: #f3ecdf; color: #14213d; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
+:focus-visible { outline: 3px solid #c08a3e; }
+main { max-width: 480px; margin: auto; background: #fff; padding: 24px; border-top: 6px solid #14213d; }
+label { display: block; margin-top: 12px; }
+input:not([type=checkbox]):not([type=radio]), select { width: 100%; padding: 8px; font: inherit; }
+fieldset { margin-top: 16px; }
+button { margin: 16px 8px 0 0; padding: 10px 18px; border: 0; background: #14213d; color: #fff; font: inherit; cursor: pointer; }
+#result { font-size: 1.3rem; font-weight: bold; }
+
+/* Shared look: navy, ivory and gold */
+body { background: radial-gradient(circle at top right, #2b4573, #0f1a30 60%); min-height: 100vh; }
+h1, h2 { color: #14213d; }
+main { background: #fffaf0; color: #14213d; border: 0; border-top: 8px solid #c9974a; border-radius: 20px; box-shadow: 0 24px 60px #0007; padding: 32px; margin: 24px auto; }
+h1 { text-align: center; }
+input:not([type=radio]):not([type=checkbox]), select { background: #fff; padding: 11px; }
+button { border-radius: 30px; font-weight: bold; }
+button:hover { background: #9a6b25; }
+button[type=reset] { background: #6b7280; }
+main { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+h1, label, input, #result { grid-column: 1 / -1; }
+#result { background: #14213d; color: #f3ecdf; padding: 16px; border-radius: 12px; text-align: center; }
+button { margin: 12px 0 0; }
+html { background: #0f1a30; }

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>TechFest Registration</h1>
+    <p>Join our college TechFest for a day of coding, design and fun.</p>
+    <form onsubmit="alert('Registration submitted successfully!')">
+      <label for="name">Participant name</label><input type="text" id="name" name="name" required>
+      <label for="email">Email</label><input type="email" id="email" name="email" required>
+      <label for="phone">Phone number (10 digits)</label><input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+      <label for="dob">Date of birth</label><input type="date" id="dob" name="dob" required>
+      <fieldset>
+        <legend>Event category</legend>
+        <label><input type="radio" name="category" value="coding" required> Coding contest</label>
+        <label><input type="radio" name="category" value="design"> Web design</label>
+        <label><input type="radio" name="category" value="quiz"> Tech quiz</label>
+      </fieldset>
+      <label><input type="checkbox" required> I accept the event terms and conditions</label>
+      <button type="submit">Submit</button><button type="reset">Reset</button>
+    </form>
+  </main>
+</body>
+</html>
